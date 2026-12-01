@@ -6,6 +6,13 @@ President, [Mindful Oracle LLC](https://mindfuloracle.com) · Atlanta
 
 I build practical, values-first AI tools for everyday workers. The Jackson Moral Governance Layer (JMGL) checks AI requests against written ethical laws and explains every decision. JMGL is **pilot-stage**: tested on synthetic data, with no independent evaluation yet.
 
+## Recognition
+
+- Presented to the Invest Atlanta board (2024) on services to support people experiencing homelessness.
+- Endorsed by George Fraser, founder of FraserNet (2008), for Get Rich and Grow Wealth: "a rigorous course and building wealth system, that provides reliable business skills."
+
+Those 2005 10 Keys now guide the Mindful Oracle Workforce Companion, a financial literacy program for everyday workers, powered by JMGL (open-source, pilot-stage AI safety filter).
+
 ## Revenue products
 
 Private tools, available on request. Start at [mindfuloracle.com](https://mindfuloracle.com).
